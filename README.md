@@ -1,4 +1,6 @@
-# WalmartWarehouseOptimization
+# Walmart
+Warehouse
+Optimization
 
 
 # CIS 3400 – Advanced Programming
