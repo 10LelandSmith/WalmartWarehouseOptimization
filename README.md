@@ -63,7 +63,7 @@ Unlike generic inventory scripts, SmartStock combines real-time spatial location
 [ ML Engine (model/reorder_model.py) ] ──► [ Depletion Predictions & Reorder Alerts ]
 ```
 
-![Application architecture](docs/architecture.png)
+
 
 ### How the Application Works
 
@@ -169,24 +169,17 @@ Designed the system architecture, structured the database schema tailored to Wal
 
 ---
 
-## 10. Application Screenshots
-
-1. **Main Store Associate Search Interface Synthetic Data**
-
-
-2. **Manager Analytics & Inventory Depletion Forecast**
-   ![Analytics Interface](docs/analytics-screen.png)
 
 ---
 
-## 11. Project Links
+## 10. Project Links
 
 **GitHub Repository:** (https://github.com/10LelandSmith/WalmartWarehouseOptimization)  
 **Deployed Application:** https://walmartwarehouseoptimization-6ybsybx3zkbuvrvmkzaiel.streamlit.app/  
 
 ---
 
-## 12. Future Improvements
+## 11. Future Improvements
 
 1. RFID scanning integration to track freight movement automatically without manual logging.
 2. Integration of seasonal holiday trend parameters into the predictive restock model.
