@@ -172,7 +172,7 @@ Designed the system architecture, structured the database schema tailored to Wal
 ## 10. Application Screenshots
 
 1. **Main Store Associate Search Interface Synthetic Data**
-   ![Main application interface](docs/main-screen.png)
+
 
 2. **Manager Analytics & Inventory Depletion Forecast**
    ![Analytics Interface](docs/analytics-screen.png)
@@ -181,9 +181,8 @@ Designed the system architecture, structured the database schema tailored to Wal
 
 ## 11. Project Links
 
-**GitHub Repository:** [Insert Link]  
-**Deployed Application:** [Insert Streamlit Community Cloud Link, if applicable]  
-**Demonstration Video:** [Insert Video Link, if applicable]
+**GitHub Repository:** (https://github.com/10LelandSmith/WalmartWarehouseOptimization)  
+**Deployed Application:** https://walmartwarehouseoptimization-6ybsybx3zkbuvrvmkzaiel.streamlit.app/  
 
 ---
 
